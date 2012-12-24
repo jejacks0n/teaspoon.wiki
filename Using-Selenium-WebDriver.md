@@ -1,6 +1,6 @@
-Teabag allows using Selenium when running specs from the rake task.  This allows you to support a broader spectrum of browsers, but is a little more complex to setup on CI etc.
+Teabag allows using Selenium when running specs from the rake task.  This allows you to test on a broader spectrum of browsers, but is slower and is a little more complex to setup on CI.
 
-This page is dedicated to how to get this setup and running.
+This page is dedicated to how to get setup and running.
 
 ## Setup
 
@@ -18,13 +18,11 @@ Teabag.setup do |config|
 end
 ```
 
-Now when you run `rake teabag` it should be using firefox to run your specs.  This is basically the same as using PhantomJS, but does require some additional setup on CI.  For instance, to get this running on Travis CI, you'll need to add a `.travis.yml` file that contains the following:
+Now when you run `rake teabag` it should be using Firefox to run your specs (right now there's only support for Firefox.)
 
-```yml
-rvm:
-  - 1.9.3
+To get this running on Travis CI, you'll need to add a `.travis.yml` file that contains the following:
+
+```yaml
 before_script:
   - 'sh -e /etc/init.d/xvfb start'
-env:
-  - DISPLAY=':99.0'
 ```
