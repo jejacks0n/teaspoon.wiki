@@ -19,7 +19,7 @@ You'll have to do this for all the suites you create where you want to use Mocha
 
 ## Example Spec
 ```javascript
-#= require jquery
+//= require jquery
 describe("My great feature", function() {
 
   it("will change the world", function() {
