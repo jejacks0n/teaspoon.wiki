@@ -5,13 +5,13 @@ This page is dedicated to how to get this setup and running.
 ## Setup
 
 You'll need to include the `selenium-webdriver` gem in your Gemfile.
-
 ```ruby
 gem "selenium-webdriver"
 ```
 
 Configure Teabag to use the selenium driver.
 
+config/initializers/teabag.rb
 ```ruby
 Teabag.setup do |config|
   config.driver = "selenium"
