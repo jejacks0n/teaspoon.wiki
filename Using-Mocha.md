@@ -7,7 +7,7 @@ config/initializers/teabag.rb
 Teabag.setup do |config|
 
   config.suite do |suite|
-    suite.javascripts = ["teabag/mocha", "expect", "sinon"]
+    suite.javascripts = ["teabag/mocha", "support/expect", "support/sinon"]
   end
 
 end
