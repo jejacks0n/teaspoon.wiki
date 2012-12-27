@@ -1,9 +1,26 @@
 This page is to help get PhantomJS running on Linux.
 
-First, for some reason that I don't understand it seems that phantomjs.rb doesn't properly depend on phantomjs-linux. If you understand what's wrong there please contribute a fix to the [phantomj.rb project](https://github.com/westoque/phantomjs.rb).
+Due to the nature of gemspecs being evaluated at package time, and not on installation time phantomjs.rb doesn't properly add the phantomjs-linux dependency, so you'll have to include it manually in your Gemfile.
 
-Because of this you'll probably have to include the `phantomjs-linux` gem in your Gemfile.
+Gemfile
+```ruby
+gem "teabag"
+gem "phantomjs-linux" if RUBY_PLATFORM =~ /linux/
+```
 
-It's also been reported that since the bin file included with phantomjs-linux is compiled for 32bit versions you may have to `sudo apt-get install ia32-libs` (check [this issue](https://github.com/modeset/teabag/issues/17)).
+It's also been reported that since the bin file included with phantomjs-linux is compiled for 32bit versions you may have to `sudo apt-get install ia32-libs` if you're running in 64bit (check [this issue](https://github.com/modeset/teabag/issues/17)).
 
+## Using your own
 
+If you'd rather use a different installation of phantomjs, you can tell Teabag to do that by setting the `phantomjs_bin` configuration directive.
+
+http://phantomjs.org/download.html
+
+config/initializers/teabag.rb
+```
+Teabag.setup do |config|
+  config.phantomjs_bin = "/path/to/phantomjs"
+end
+```
+
+It's important to understand how this works across different platforms and you should add whatever logic you need around this.
