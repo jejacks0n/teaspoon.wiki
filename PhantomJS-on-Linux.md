@@ -1,6 +1,6 @@
 This page is to help get PhantomJS running on Linux.
 
-Due to the nature of gemspecs being evaluated at package time, and not on installation time phantomjs.rb doesn't properly add the phantomjs-linux dependency, so you'll have to include it manually in your Gemfile.
+Due to the nature of gemspecs being evaluated at package time, and not on installation, phantomjs.rb doesn't properly add the phantomjs-linux dependency, so you'll have to include it manually in your Gemfile.
 
 Gemfile
 ```ruby
@@ -24,3 +24,5 @@ end
 ```
 
 It's important to understand how this works across different platforms and you should add whatever logic you need around this.
+
+If all else fails, you might want to consider [[Using Selenium WebDriver|Using Selenium WebDriver]].
