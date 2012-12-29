@@ -26,3 +26,5 @@ To get this running on Travis CI, you'll need to add a `.travis.yml` file that c
 before_script:
   - 'sh -e /etc/init.d/xvfb start'
 ```
+
+**Note:** You can also override the driver using `rake teabag DRIVER=selenium`
