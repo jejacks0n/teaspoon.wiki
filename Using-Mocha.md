@@ -13,7 +13,7 @@ Teabag.setup do |config|
 end
 ```
 
-You'll notice that we also included [expect.js](https://github.com/LearnBoost/expect.js) and [sinon.js](http://sinonjs.org) in here -- these are useful libraries that we like, but you're free to use others (like [should.js](https://github.com/visionmedia/should.js/)).  It's also worth noting that you could alternatively require `expect.js` and `sinon.js` from within your spec_helper -- which is advised, but to simplify this article we did it in one step.
+You'll notice that we also included [expect.js](https://github.com/LearnBoost/expect.js) and [sinon.js](http://sinonjs.org) in our base -- these are useful libraries that we like, but you're free to use others like [should.js](https://github.com/visionmedia/should.js/).  You should technically require support libraries from within your spec helper -- which is advised, but to simplify this article we did it in one step.
 
 You'll have to do this for all the suites you create where you want to use Mocha.
 
