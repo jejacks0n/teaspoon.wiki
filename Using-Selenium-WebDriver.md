@@ -1,4 +1,4 @@
-Teabag allows using Selenium when running specs from the rake task.  This allows you to test on a broader spectrum of browsers, but is slower and is a little more complex to setup on CI.
+Teabag allows using Selenium when running specs from the rake task or command line interface.  This allows you to test on a broader spectrum of browsers, but is slower and is a little more complex to setup on CI.
 
 This page is dedicated to how to get setup and running.
 
@@ -11,7 +11,7 @@ gem "selenium-webdriver"
 
 Configure Teabag to use the selenium driver.
 
-config/initializers/teabag.rb
+teabag_env.rb
 ```ruby
 Teabag.setup do |config|
   config.driver = "selenium"
@@ -27,4 +27,4 @@ before_script:
   - 'sh -e /etc/init.d/xvfb start'
 ```
 
-**Note:** You can also override the driver using `rake teabag DRIVER=selenium`
+You can also override the driver using `rake teabag DRIVER=selenium` or `bundle exec teabag --driver=selenium`.
