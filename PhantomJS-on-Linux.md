@@ -4,7 +4,6 @@ Due to the nature of gemspecs being evaluated at package time, and not on instal
 
 Gemfile
 ```ruby
-gem "teabag"
 gem "phantomjs-linux" if RUBY_PLATFORM =~ /linux/
 ```
 
@@ -16,7 +15,7 @@ If you'd rather use a different installation of phantomjs, you can tell Teabag t
 
 http://phantomjs.org/download.html
 
-config/initializers/teabag.rb
+teabag_env.rb
 ```
 Teabag.setup do |config|
   config.phantomjs_bin = "/path/to/phantomjs"
