@@ -1,4 +1,4 @@
-This page provides a quick and simple walkthrough of how to being writing Javascript specs using Teabag.
+This page provides a quick and simple walkthrough of how to begin writing Javascript specs using Teabag.
 
 1. Create a new Rails app
 2. Install Teabag and bootstrap it with the generator (`rails g teabag:install`)
