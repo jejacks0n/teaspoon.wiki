@@ -18,8 +18,7 @@ Teabag.setup do |config|
 end
 ```
 
-Now when you run `rake teabag` it should be using Firefox to run your specs (right now there's only support for Firefox.)
-
+Now when you run `rake teabag` it should be using Firefox to run your specs (right now there's only support for Firefox.) You can also override the driver using `rake teabag DRIVER=selenium` or `bundle exec teabag --driver=selenium`.
 
 ## Travis CI
 
@@ -31,5 +30,3 @@ before_script:
 env:
   - DISPLAY=":99.0"
 ```
-
-You can also override the driver using `rake teabag DRIVER=selenium` or `bundle exec teabag --driver=selenium`.
