@@ -25,7 +25,7 @@ end
 And when running the rake task.
 
 ```
-PHANTOMJS_BIN=phantomjs rake teabag
+rake teabag PHANTOMJS_BIN=phantomjs
 ```
 
 If all else fails, you might want to consider [[Using Selenium WebDriver|Using Selenium WebDriver]].
