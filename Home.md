@@ -11,4 +11,4 @@
 
 ## Drivers
 - [[Using Selenium WebDriver|Using Selenium WebDriver]] - Don't like or don't have support for PhantomJS? Use Selenium WebDriver with Firefox instead.
-- [[PhantomJS on Linux|PhantomJS on Linux]] - Having issues with PhantomJS on Linux? Maybe this has some useful information.
+- [[Using PhantomJS|Using PhantomJS]] - Having issues with PhantomJS? Here's some useful information for using your own installation, and getting setup with CI.
