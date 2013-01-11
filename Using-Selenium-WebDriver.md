@@ -24,6 +24,7 @@ Now when you run `rake teabag` it should be using Firefox to run your specs (rig
 
 To get this running on Travis CI, you'll need to add a `.travis.yml` file that contains the following:
 
+.travis.yml
 ```yaml
 before_script:
   - 'sh -e /etc/init.d/xvfb start'
