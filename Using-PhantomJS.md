@@ -11,7 +11,7 @@ This can cause some issues on Heroku, and since the bin file included with phant
 
 ## Using your own installation / bin
 
-If you'd rather use a different installation of phantomjs, you can tell Teabag to do that by setting the `phantomjs_bin` configuration directive, or by setting the PHANTOMJS_BIN environment variable.
+If you'd rather use a different installation of phantomjs, you can tell Teabag to do that by setting the `phantomjs_bin` configuration directive.
 
 http://phantomjs.org/download.html
 
@@ -22,11 +22,7 @@ Teabag.setup do |config|
 end
 ```
 
-And when running the rake task.
-
-```
-rake teabag PHANTOMJS_BIN=phantomjs
-```
+This can be overridden by using the PHANTOMJS_BIN environment variable. Use `rake teabag PHANTOMJS_BIN=phantomjs` or `PHANTOMJS_BIN=phantomjs bundle exec teabag`.
 
 If all else fails, you might want to consider [[Using Selenium WebDriver|Using Selenium WebDriver]].
 
