@@ -20,11 +20,16 @@ end
 
 Now when you run `rake teabag` it should be using Firefox to run your specs (right now there's only support for Firefox.)
 
+
+## Travis CI
+
 To get this running on Travis CI, you'll need to add a `.travis.yml` file that contains the following:
 
 ```yaml
 before_script:
   - 'sh -e /etc/init.d/xvfb start'
+env:
+  - DISPLAY=":99.0"
 ```
 
 You can also override the driver using `rake teabag DRIVER=selenium` or `bundle exec teabag --driver=selenium`.
