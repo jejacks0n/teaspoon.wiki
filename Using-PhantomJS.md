@@ -40,5 +40,5 @@ The following can be placed into a `.travis.yml`. Since TravisCI has PhantomJS i
 rvm:
   - 1.9.3
 env:
-  - DISPLAY=":99.0" PHANTOMJS_BIN=phantomjs
+  - PHANTOMJS_BIN=phantomjs
 ```
