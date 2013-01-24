@@ -9,7 +9,9 @@ Teabag.setup do |config|
 end
 ```
 
-And it's common that you'd want the rake tasks from the root of your engine as well.  You can add the rake tasks to your own RakeFile by mapping it to run app:teabag:
+After doing that you can create (or move) the spec/javascripts path in the root of your engine.
+
+It's also common that you'd want the rake tasks from the root of your engine as well.  You can add the rake tasks to your own RakeFile by mapping it to run app:teabag:
 ```ruby
 desc "Run the javascript specs"
 task :teabag => "app:teabag"
