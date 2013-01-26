@@ -7,7 +7,7 @@ config/initializers/teabag.rb
 Teabag.setup do |config|
 
   config.suite do |suite|
-    suite.javascripts = ["teabag/mocha", "support/chai", "support/sinon"]
+    suite.javascripts = ["teabag/mocha", "support/expect", "support/sinon"]
   end
 
 end
@@ -15,7 +15,7 @@ end
 
 You'll notice that we also included [expect.js](https://github.com/LearnBoost/expect.js) and [sinon.js](http://sinonjs.org) in our base -- these are useful libraries that we like, but you're free to use others like [should.js](https://github.com/visionmedia/should.js/).  You should technically require support libraries from within your spec helper -- which is advised, but to simplify this article we did it in one step.
 
-Check out the [konacha-chai-matchers](https://github.com/matthijsgroen/konacha-chai-matchers) project -- there's some good stuff in there.
+If you're into [Chai](http://chaijs.com), we include it as a support library as well. And you should check out the [konacha-chai-matchers](https://github.com/matthijsgroen/konacha-chai-matchers) project -- there's some good stuff in there and you can easily utilize the features there within Teabag.
 
 You'll have to do this for all the suites you create where you want to use Mocha.
 
