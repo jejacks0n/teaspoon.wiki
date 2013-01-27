@@ -1,4 +1,4 @@
-If you're using RequireJS and want full integration with Teabag you'll want to do something like the following in your spec helper.
+If you're using RequireJS and want full integration with Teabag you'll want to setup your spec helper like the following.
 
 spec/javascripts/spec_helper.js
 ```javacsript
