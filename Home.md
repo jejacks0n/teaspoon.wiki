@@ -1,6 +1,7 @@
 ## General
 - [[Quick Start Walkthrough|Quick Start Walkthrough]] - New to Javascript testing? Get started with this basic walkthrough.
 - [[Testing Engine Assets|Testing Engine Assets]] - Building a Rails Engine? Test your code relative to your engine with this technique.
+- [[RequireJS with Teabag|RequireJS with Teabag]] - Using RequireJS or AMD? This outlines a good integration technique.
 
 
 ## Test Frameworks
