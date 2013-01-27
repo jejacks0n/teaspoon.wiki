@@ -16,7 +16,7 @@ describe("My great feature", function() {
 ```
 
 ## Example Fixture Usage
-```coffeescript
+```javascript
 //= require jquery
 fixture.preload("fixture.html", "fixture.json"); // make the actual requests for the files
 
