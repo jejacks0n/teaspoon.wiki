@@ -1,7 +1,8 @@
 If you're using RequireJS and want full integration with Teabag you'll want to setup your spec helper something like the following.
 
 spec/javascripts/spec_helper.js
-```javacsript
+
+```javascript
 //= require require.js
 requirejs.config({baseUrl: "/assets"});
 Teabag.defer = true;
@@ -18,6 +19,7 @@ The same logic should apply to any AMD library, and doing this allows you to foc
 Your specs and implementations should look something like the following:
 
 spec/javascripts/songs/bikini_spec.coffee
+
 ```javascript
 define("songs/bikini_spec", ["songs/bikini"], function(bikini) {
   describe("bikini", function() {
