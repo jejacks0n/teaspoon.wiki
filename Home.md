@@ -13,3 +13,8 @@
 ## Drivers
 - [[Using Selenium WebDriver|Using Selenium WebDriver]] - Don't like or don't have support for PhantomJS? Use Selenium WebDriver with Firefox instead.
 - [[Using PhantomJS|Using PhantomJS]] - Having issues with PhantomJS? Here's some useful information for using your own installation, and getting setup with CI.
+
+
+## Blogish
+
+- [[The Story (as told by jejacks0n)|The Story (as told by jejacks0n)]] - Background about why we wanted to create Teabag.
