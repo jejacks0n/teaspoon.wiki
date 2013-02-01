@@ -6,7 +6,7 @@ This page provides migration steps for Teabag, and at the bottom provides a list
 
 ## Migration Steps
 
-1. Remove Jasminerice from your Gemfile and delete the initializer (config/initializers/jasminerice.rb).
+1. Remove Jasminerice from your Gemfile and delete the initializer (`config/initializers/jasminerice.rb`).
 2. Add Teabag to your Gemfile with `gem "teabag"` and install it with `rails g teabag:install`
 3. Rename `spec/javascripts/spec.js` to `spec/javascripts/spec_helper.js` (or .js.coffee, etc.)
 
