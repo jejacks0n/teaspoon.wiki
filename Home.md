@@ -19,3 +19,4 @@
 
 - [[The Story (as told by jejacks0n)|The Story (as told by jejacks0n)]] - Background about why we wanted to create Teabag.
 - [[Single File Teabag Setup|Single File Teabag Setup]] - An example of a simple (one file) Teabag setup to write coffeescript / run your specs.
+- [[Migrating from Jasminerice|Migrating from Jasminerice]] - Migrating from Jasminerice? Follow this simple walkthrough.
