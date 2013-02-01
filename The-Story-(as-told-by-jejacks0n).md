@@ -18,7 +18,7 @@ On a tangent, one library worth noting is [Konacha](https://github.com/jfirebaug
 
 I want to get people thinking about these problems. I want Javascript to be a first class citizen in Rails, to be tested well (and easily), and it's headed in that direction. I want any project that's helping that to be recognized and either taken from, or contributed to. In a standards friendly way so I don't have to rewrite half of my specs every time one of the projects falls by the wayside.
 
-The thing that had initially spawned Teabag was that Evergreen dependencies were out of date, and the project looked/looks? to be unmaintained. I had specifically been looking for Jasmine solutions because I was trying to update a project that has a ton of Jasmine specs, and was important to have running on CI. I wasn't thrilled with any of the existing prospects. It wasn't until after I started on the project that I played around with Mocha (being delightfully surprised), so we added support for it. QUnit was added near the end to help match a more TestUnit sort of practice.
+The thing that had initially spawned Teabag was that Evergreen dependencies were out of date, and the project was no longer maintained. I had specifically been looking for Jasmine solutions because I was trying to update a project that has a ton of Jasmine specs, and was important to have running on CI. I wasn't thrilled with any of the existing prospects. It wasn't until after I started on the project that I played around with Mocha (being delightfully surprised), so we added support for it. QUnit was added near the end to help match a more TestUnit sort of practice.
 
 There it is.. and here's a list of other projects worth investigating. If I missed one please let me know.
 
@@ -33,3 +33,7 @@ There it is.. and here's a list of other projects worth investigating. If I miss
 I recently found out that Jasminerice was no longer maintained, so I decided to contribute to the project -- it's what I was using for a while, and while I think Teabag takes a considerably better approach (that allows for running one off files, etc.), I think it's good for the community to have options.
 
 If you want something simpler than Teabag, I would suggest you check out Jasminerice.
+
+## Evergreen
+
+I've recently offered to help maintain the project.
