@@ -16,7 +16,7 @@ While you can use a manifest approach with Teabag, you lose some of the really c
 
 ### I'd prefer to utilize a better testing setup.
 
-Awesome! You'll just need to make sure your spec files are named properly -- matching _spec (eg. filename_spec.js -- or js.coffee etc.)
+Awesome! You'll just need to make sure your spec files are named properly (eg. filename_spec.js -- or js.coffee etc.)
 
 Update your spec_helper to **not** require all the specs.. by default this is a `require_tree .` directive, but you may have changed it.
 
