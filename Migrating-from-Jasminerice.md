@@ -4,6 +4,8 @@ Because of this I would encourage people using Jasminerice to migrate to another
 
 This page provides migration steps for Teabag, and at the bottom provides a list of alternative projects that might be useful.
 
+While migration is fairly painless your results may vary.
+
 ## Migration Steps
 
 1. Remove Jasminerice from your Gemfile and delete the initializer (`config/initializers/jasminerice.rb`).
