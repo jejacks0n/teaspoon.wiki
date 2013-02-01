@@ -24,17 +24,13 @@ The thing that had initially spawned Teabag was that Evergreen dependencies were
 
 There it is.. and here's a list of other projects worth investigating. If I missed one please let me know.
 
-### Jasminerice
-
-- [Jasminerice](https://github.com/bradphelan/jasminerice)
+### [Jasminerice](https://github.com/bradphelan/jasminerice)
 
 I recently found out that Jasminerice was no longer maintained, so I decided to contribute to the project -- it's what I was using for a while, and while I think Teabag takes a considerably better approach (that allows for running one off files, etc.), I think it's good for the community to have options.
 
 If you want something simpler than Teabag, I would suggest you check out Jasminerice.
 
-### Evergreen
-
-- [Evergreen](https://github.com/jnicklas/evergreen)
+### [Evergreen](https://github.com/jnicklas/evergreen)
 
 I've recently offered to help maintain the project.
 
