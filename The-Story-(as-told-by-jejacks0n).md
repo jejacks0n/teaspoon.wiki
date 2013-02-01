@@ -9,7 +9,7 @@ I had these desires:
 - An easy way to run tests on CI.
 - The ability to group tests into suites.
 
-Teabag was born of the desire for solutions to those things, and while I worked on it I realized a two things.
+Teabag was born of the desire for solutions to those things, and while I worked on it I realized a few things.
 
 1. Javascript tests should be more like how we write and wire up our ruby specs.
 2. If you make it easy to run on the command line, it will naturally work well on CI.
