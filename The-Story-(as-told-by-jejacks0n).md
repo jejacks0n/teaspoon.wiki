@@ -2,7 +2,7 @@ There are some great resources out there for testing Javascript these days, and 
 
 Over the past 4 years though this hasn't been entirely true, and we've changed test runners no less than 4 times in as many years. There was blueridge, and then we used jasmine-rails, and Evergreen, and finally Jasminerice. While each of these were/are good projects (and their development much appreciated), there was always some feature that we wanted and weren't able to get into the projects -- I've tried to / contributed to no less than three of the projects mentioned.
 
-At the end of the day thought, some problems still remained. Most of the libraries were either too simplistic in nature (only allowed running from the browser), or were too complicated -- using guard etc. and most focusing on only one test framework.
+At the end of the day though, some problems still remained. Most of the libraries were either too simplistic in nature (only allowed running from the browser), or were too complicated -- using guard etc. and most focusing on only one test framework.
 
 I had these desires:
 - Great Rails asset pipeline support.
