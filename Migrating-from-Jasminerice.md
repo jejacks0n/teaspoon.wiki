@@ -53,6 +53,10 @@ If you're using jasmine-jquery you'll have to require it in your spec_helper (th
 //= require support/jasmine-jquery
 ```
 
+## Using Fixtures
+
+When migrating from Jasminerice, you may have to deal with a change in syntax involving fixtures. You no longer need `preloadFixtures()` calls, and you should change `loadFixtures` to `fixture.load` in all of your specs.
+
 ## Alternate Projects
 
 Here's a list of alternative projects that you might want to check out as well:
