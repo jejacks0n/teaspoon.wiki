@@ -13,8 +13,6 @@ Teabag.setup do |config|
 end
 ```
 
-You'll have to do this for all the suites where you want to use QUnit.
-
 ## Example Test
 ```javascript
 //= require jquery
