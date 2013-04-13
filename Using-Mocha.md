@@ -17,8 +17,6 @@ You'll notice that we also included [expect.js](https://github.com/LearnBoost/ex
 
 If you're into [Chai](http://chaijs.com), we include it as a support library as well. And you should check out the [konacha-chai-matchers](https://github.com/matthijsgroen/konacha-chai-matchers) project -- there's some good stuff in there and you can easily utilize the features there within Teabag.
 
-You'll have to do this for all the suites you create where you want to use Mocha.
-
 ## Example Spec
 ```javascript
 //= require jquery
