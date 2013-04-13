@@ -15,7 +15,7 @@ end
 
 And in your spec helper:
 ```javascript
-# angular-scenario expectations require futures:
+// angular-scenario expectations require futures:
 window._expect = function(value) { expect({value: value}) }
 ```
 
