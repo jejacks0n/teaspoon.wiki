@@ -13,6 +13,12 @@ Teabag.setup do |config|
 end
 ```
 
+And in your spec helper:
+```javascript
+# angular-scenario expectations require futures:
+window._expect = function(value) { expect({value: value}) }
+```
+
 ## Example Spec
 ```javascript
 describe("My great feature", function() {
