@@ -15,11 +15,10 @@ Example:
 ```bash
 PHANTOMJS_BIN=/usr/local/bin/phantomjs bundle exec teabag
 ```
+
+You can check out [this issue](https://github.com/modeset/teabag/issues/17) for more information.
+
 ### Older Package Versions
 
 The package manager on some Linux systems installs an old version of phantomjs.  If a phantomjs problem is encountered, try installing the latest version directly from [phantomjs.org](http://phantomjs.org/download.html). 
 
-
-
-
-You can check out [this issue](https://github.com/modeset/teabag/issues/17) for more information.
