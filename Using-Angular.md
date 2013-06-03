@@ -1,19 +1,7 @@
 You can use Teabag to test Angular.  This is an experimental feature and should probably be added to and updated.
 
-To get setup for Angular testing configure your suites to use Angular instead of Jasmine.
+To get setup for Angular testing configure your suites for the Angular scenario spec helper:
 
-config/initializers/teabag.rb
-```ruby
-Teabag.setup do |config|
-
-  config.suite do |suite|
-    suite.javascripts = ["teabag-angular"]
-  end
-
-end
-```
-
-And in your spec helper:
 ```javascript
 // angular-scenario expectations require futures:
 window._expect = function(value) { expect({value: value}) }
@@ -45,6 +33,50 @@ describe("Using fixtures", function() {
     _expect(document.getElementById("fixture_view").tagName).toBe("DIV");
     _expect(this.fixtures[0]).toBe(fixture.el); // the element is available as a return value and through fixture.el
     _expect(this.fixtures[1]).toEqual(fixture.json[0]); // the json for json fixtures is returned, and available in fixture.json
+  });
+});
+```
+
+## Example Directive Spec
+
+This test expects there to be a directive that restricts to an (E)lement and a scoped property called `aScopeProp`. It also expects that you are using external templates (via the directive object property `templateUrl`), in this case it is expecting a HAML-marked-up template. You'll need to make sure you're loading angular-mocks.js along with angular.js, and likely angular-resource.js.
+
+```javascript
+describe('Test My Directive', function() {
+  var el, scope, $httpBackend;
+
+  // we have to mock out test version of our application and 
+  // decorate $httpBackend for the ngMockE2E version, otherwise 
+  // it'll try and use the standard $httpBackend provider from angular mocks.
+  var myAppDev = angular.module('myAppDev', ['ngMockE2E']);
+  myAppDev.config(function ($provide) {
+    $provide.decorator('$httpBackend', angular.mock.e2e.$httpBackendDecorator);
+  }); 
+
+  beforeEach(angular.mock.module("myAppDev"));
+
+  beforeEach(inject(function($injector) {
+    // grab the $httpBackend provider we decorated above and
+    // make sure the HAML template is served by the server and not locally
+    $httpBackend = $injector.get('$httpBackend');
+    $httpBackend.whenGET('path/to/my/_partial').passThrough();
+  }));
+
+  beforeEach(inject(function($compile, $rootScope) {
+    // make our scope easier to reference
+    scope = $rootScope;
+    // create a mock bit of data that matches the same-named scoped property from our directive
+    scope.aScopeProp = "foo";
+
+    // mock the rendered markup we expect and compile it and setup the data-binding
+    el = angular.element('<myDirective><p>{{aScopeProp}}</p></myDirective>');
+    $compile(el)(scope);
+    scope.$digest();
+  }));
+
+  it('should show current property text', function() {
+    // the p element should contain our expected property text
+    expect(el.find("p").text()).toContain("foo"); 
   });
 });
 ```
