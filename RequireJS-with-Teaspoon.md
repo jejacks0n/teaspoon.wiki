@@ -1,7 +1,7 @@
-## Setting up Teabag
-If you're using RequireJS and want full integration with Teabag you can set the option of "use_require" in your suite config.
+## Setting up Teaspoon
+If you're using RequireJS and want full integration with Teaspoon you can set the option of "use_require" in your suite config.
 
-config/initializers/teabag.rb
+config/initializers/teaspoon.rb
 ```ruby
 config.suite do |suite|
   suite.use_require = true
@@ -19,12 +19,12 @@ When this test suite runs, it will embed a require configuration and a require b
 ```javascript
 require.config({
   paths: {
-    Teabag: '/assets'
+    Teaspoon: '/assets'
   }
 });
 
-require(['Teabag/SomeModel_spec.js'] , function () {
-  Teabag.execute();
+require(['Teaspoon/SomeModel_spec.js'] , function () {
+  Teaspoon.execute();
 });
 ```
 
@@ -42,11 +42,11 @@ define(['SomeModel'] , function (SomeModel) {
 
 ## Shared behaviors
 
-If you have any shared behaviors you'd like to require, you can use the 'Teabag' path prefix to include that file. If you had your behavior in the specs/javascripts/behaviors directory, it would look like so:
+If you have any shared behaviors you'd like to require, you can use the 'Teaspoon' path prefix to include that file. If you had your behavior in the specs/javascripts/behaviors directory, it would look like so:
 
 SomeModel_spec.js
 ```javascript
-define(['SomeModel' , 'Teabag/behaviors/SharedModel_behavior'] , function (SomeModel , SharedModel_behavior) {
+define(['SomeModel' , 'Teaspoon/behaviors/SharedModel_behavior'] , function (SomeModel , SharedModel_behavior) {
   describe('SomeModel' , function () {
     SharedModel_behavior();
   });
