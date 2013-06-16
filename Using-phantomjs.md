@@ -1,4 +1,4 @@
-Teabag will use phantomjs by default. Most of the time this should just work. 
+Teaspoon will use phantomjs by default. Most of the time this should just work. 
 
 If phantomjs is found on your system it will be used, otherwise the phantomjs.rb gem will be used.
 
@@ -13,12 +13,11 @@ If after [installing phantomjs](http://phantomjs.org/download.html), it is still
 Example:
 
 ```bash
-PHANTOMJS_BIN=/usr/local/bin/phantomjs bundle exec teabag
+PHANTOMJS_BIN=/usr/local/bin/phantomjs bundle exec teaspoon
 ```
 
-You can check out [this issue](https://github.com/modeset/teabag/issues/17) for more information.
+You can check out [this issue](https://github.com/modeset/teaspoon/issues/17) for more information.
 
 ### Older Package Versions
 
 The package manager on some Linux systems installs an old version of phantomjs.  If a phantomjs problem is encountered, try installing the latest version directly from [phantomjs.org](http://phantomjs.org/download.html). 
-
