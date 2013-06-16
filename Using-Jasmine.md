@@ -1,4 +1,4 @@
-By default Teabag uses Jasmine.  You shouldn't have to do anything at all to get your specs running / passing using Jasmine.
+By default Teaspoon uses Jasmine.  You shouldn't have to do anything at all to get your specs running / passing using Jasmine.
 
 Congratulations, you're done.  Now go write some specs.
 
