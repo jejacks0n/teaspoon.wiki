@@ -2,19 +2,19 @@ The Jasminerice project is no longer being maintained by it's creator, which is 
 
 Because of this I would encourage people using Jasminerice to migrate to another runner for future and potentially current projects.
 
-This page provides migration steps for Teabag, and at the bottom provides a list of alternative projects that might be useful.
+This page provides migration steps for Teaspoon, and at the bottom provides a list of alternative projects that might be useful.
 
 While migration is fairly painless your results may vary.
 
 ## Migration Steps
 
 1. Remove Jasminerice from your Gemfile and delete the initializer (`config/initializers/jasminerice.rb`).
-2. Add Teabag to your Gemfile with `gem "teabag"` and install it with `rails g teabag:install`
+2. Add Teaspoon to your Gemfile with `gem "teaspoon"` and install it with `rails g teaspoon:install`
 3. Rename `spec/javascripts/spec.js` to `spec/javascripts/spec_helper.js` (or .js.coffee, etc.)
 
-This is where it gets interesting. So, Teabag prefers that you name your files a specific way (filename_spec.js), while Jasminerice uses a manifest approach (requiring all your spec files from spec.js).
+This is where it gets interesting. So, Teaspoon prefers that you name your files a specific way (filename_spec.js), while Jasminerice uses a manifest approach (requiring all your spec files from spec.js).
 
-While you can use a manifest approach with Teabag, you lose some of the really cool features -- like running a single file instead of your entire suite.. Read on based on what you'd like to do.
+While you can use a manifest approach with Teaspoon, you lose some of the really cool features -- like running a single file instead of your entire suite.. Read on based on what you'd like to do.
 
 ### I'd prefer to utilize a better testing setup.
 
@@ -28,12 +28,12 @@ If you're using jasmine-jquery you'll need to require it in your spec_helper (th
 //= require support/jasmine-jquery
 ```
 
-Browse to `/teabag` instead of `/jasmine`.
+Browse to `/teaspoon` instead of `/jasmine`.
 
 
 ### I don't care about cool features.
 
-That's cool, you'll just need to adjust your configuration a bit. Open up `config/initializers/teabag.rb` and change the configuration for the default suite to this:
+That's cool, you'll just need to adjust your configuration a bit. Open up `config/initializers/teaspoon.rb` and change the configuration for the default suite to this:
 
 ```ruby
 config.suite do |suite|
@@ -41,7 +41,7 @@ config.suite do |suite|
 end
 ```
 
-Browse to `/teabag` instead of `/jasmine`.. or if you'd rather, you can update the configuration further.
+Browse to `/teaspoon` instead of `/jasmine`.. or if you'd rather, you can update the configuration further.
 
 ```ruby
 config.mount_at = "/jasmine"
