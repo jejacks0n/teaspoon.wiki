@@ -1,12 +1,12 @@
 To get setup for QUnit you'll need to configure your suites.  Since QUnit tests aren't considered specs, we need to adjust the path to point to `test/javascripts`.  You should make a `test/javascripts` path and then change your suite(s).
 
-config/initializers/teabag.rb
+config/initializers/teaspoon.rb
 ```ruby
-Teabag.setup do |config|
+Teaspoon.setup do |config|
 
   config.suite do |suite|
     suite.matcher = "test/javascripts/**/*_test.{js,js.coffee,coffee}"
-    suite.javascripts = ["teabag/qunit"]
+    suite.javascripts = ["teaspoon/qunit"]
     suite.helper = "test_helper"
   end
 
