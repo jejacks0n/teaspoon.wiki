@@ -1,4 +1,4 @@
-It was recently pointed out to me that in simple use cases Teabag isn't as simple as it could be. In theory we would like you to be able to drop in the gem and get going without anything else, but it's not setup quite like that.  This article explains how you can use Teabag to better outline your dependency chain and why we've set it up like this.
+It was recently pointed out to me that in simple use cases Teaspoon isn't as simple as it could be. In theory we would like you to be able to drop in the gem and get going without anything else, but it's not setup quite like that.  This article explains how you can use Teaspoon to better outline your dependency chain and why we've set it up like this.
 
 If you don't care about this sort of thing and you have a simple setup you can simply leave the `= require application.js` in your spec helper.
 
@@ -13,4 +13,3 @@ I'm not a fan of RequireJS and CommonJS because they're actually more complex th
 If we require our dependencies in our implementation files where they're needed, we can run one off specs that properly require spec_helper and the file(s) we're testing.  Which can give us a huge performance increase on large projects where compilation from coffeescript to javascript is happening.
 
 Here's an example setup that I like:
-
