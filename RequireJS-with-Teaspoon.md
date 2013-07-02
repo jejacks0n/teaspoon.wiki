@@ -15,15 +15,16 @@ spec/javascripts/spec_helper.js
 //= require require
 ```
 
-When this test suite runs, it will embed a require configuration and a require block to load all the specs that need to be ran. Similar to below:
+When this test suite runs, it will embed a require configuration and a require block to load all the specs that need to be run, similar to below. If you're using a library that stores a requirejs config at `Rails.application.config.requirejs.user_config`, such as [requirejs-rails](https://github.com/jwhitley/requirejs-rails), this config will be used, with `baseUrl` overridden to `'/assets'`.
+
 ```javascript
 require.config({
   paths: {
-    Teaspoon: '/assets'
+    baseUrl: '/assets'
   }
 });
 
-require(['Teaspoon/SomeModel_spec.js'] , function () {
+require(['SomeModel_spec.js'] , function () {
   Teaspoon.execute();
 });
 ```
@@ -42,11 +43,11 @@ define(['SomeModel'] , function (SomeModel) {
 
 ## Shared behaviors
 
-If you have any shared behaviors you'd like to require, you can use the 'Teaspoon' path prefix to include that file. If you had your behavior in the specs/javascripts/behaviors directory, it would look like so:
+If you have any shared behaviors you'd like to require, for instance in the directory `specs/javascripts/behaviors`, it would look like so:
 
 SomeModel_spec.js
 ```javascript
-define(['SomeModel' , 'Teaspoon/behaviors/SharedModel_behavior'] , function (SomeModel , SharedModel_behavior) {
+define(['SomeModel' , 'behaviors/SharedModel_behavior'] , function (SomeModel , SharedModel_behavior) {
   describe('SomeModel' , function () {
     SharedModel_behavior();
   });
