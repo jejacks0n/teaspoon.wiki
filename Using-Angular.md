@@ -60,6 +60,9 @@ describe('Test My Directive', function() {
     // make sure the HAML template is served by the server and not locally
     $httpBackend = $injector.get('$httpBackend');
     $httpBackend.whenGET('path/to/my/_partial').passThrough();
+    // a note about the above line; since your HAML is likely served to the browser via a GET request,
+    // we have to get the template via the whenGet() instead of traditionally via the html2js preprocessor    
+    // that is found in Karma JSRunner
   }));
 
   beforeEach(inject(function($compile, $rootScope) {
