@@ -7,7 +7,7 @@ config/initializers/teaspoon.rb
 Teaspoon.setup do |config|
 
   config.suite do |suite|
-    suite.javascripts = ["teaspoon/mocha", "support/expect", "support/sinon"]
+    suite.javascripts = ["teaspoon-mocha", "support/expect", "support/sinon"]
   end
 
 end
