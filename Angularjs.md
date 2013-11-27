@@ -13,7 +13,7 @@ And you're set. Head over to the [AngularJS guide on unit testing](http://docs.a
 
 ### Fixtures
 
-You may use teaspoon's fixtures, and use them with $httpBackend for instance:
+You may use Teaspoon's fixtures with $httpBackend for example:
 
 ```javascript
 angular.module('myapp', []).controller('DocumentListCtrl', function ($http, $scope) {
@@ -43,6 +43,21 @@ describe("Using fixtures", function () {
 
   it("must fetch documents", function () {
     expect(scope.documents.length).toEqual(fixtures[0].length);
+  });
+});
+```
+
+When testing a directive, you may want to populate $templateCache using a HTML fixture:
+
+```javascript
+fixture.preload("modal.html");
+
+describe("MyModal", function () {
+  beforeEach(module('my.modal'));
+
+  beforeEach(inject(function ($templateCache) {
+    var fixtures = fixture.load("modal.html");
+    $templateCache.put(fixtures[0]);
   });
 });
 ```
