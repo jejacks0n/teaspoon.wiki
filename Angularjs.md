@@ -21,6 +21,7 @@ angular.module('myapp', []).controller('DocumentListCtrl', function ($http, $sco
     scope.documents = documents;
   });
 });
+```
 
 ```javascript
 fixture.preload("documents.json");
