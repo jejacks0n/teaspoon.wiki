@@ -52,16 +52,53 @@ When testing a directive, you may want to populate $templateCache using a HTML f
 ```javascript
 fixture.preload("modal.html");
 
-describe("MyModal", function () {
-  beforeEach(module('my.modal'));
-
+describe("MyModalDirective", function () {
   beforeEach(inject(function ($templateCache) {
     var fixtures = fixture.load("modal.html");
-    $templateCache.put(fixtures[0]);
+    $templateCache.put("modal.html", fixtures[0]);
   });
 });
 ```
 
 ## E2E testing
 
-For **E2E testing** (or integration testing), teaspoon provides an experimental integration of angular-scenario's runner.
+For **E2E testing** (or integration testing), teaspoon provides an integration of [angular-scenario](http://docs.angularjs.org/guide/dev_guide.e2e-testing)'s runner.
+
+You must create a new test suite, dedicated to E2E testing, in `config/initializers/teaspoon.rb`:
+
+```ruby
+Teaspoon.setup do |config|
+  # [snip]
+
+  config.suite :e2e do |suite|
+    suite.matcher = "test/javascripts/scenarios/**/*.{js,coffee}"
+    suite.helper = "e2e_helper"
+    suite.javascripts = ["teaspoon-angular"]
+    suite.stylesheets = ["teaspoon"]
+  end
+end
+```
+
+Then put your E2E tests into `test/javascript/scenarios`. For example:
+
+```javascript
+describe("Document List", function () {
+  beforeEach(function () {
+    browser().navigateTo('/documents');
+  });
+
+  it("must list documents", function () {
+    expect(repeater('document in documents').count()).toEqual(5);
+  });
+});
+```
+
+Head to Angular's [E2E testing guide](http://docs.angularjs.org/guide/dev_guide.e2e-testing) for more.
+
+### Fixtures
+
+You can't control Teaspoon fixtures in E2E tests, because mocks are not happening in the frame where tests are run, but within the iframe where angular-scenario is loading your website.
+
+## Protractor
+
+The AngularJS team is about to replace angular-scenario with [Protractor](https://github.com/angular/protractor), which can't be integrated into Teaspoon directly, because Protractor no longer runs in the browser, but through selenium/webdriver.
