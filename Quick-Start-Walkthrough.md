@@ -17,7 +17,7 @@ Let's write a basic implementation in CoffeeScript using Jasmine (though you cou
 describe "Calculator", ->
 
   it "should add two digits", ->
-    expect( new Calculator().add(2,2) ).to.equal(4)
+    expect( new Calculator().add(2,2) ).toBe(4)
 ```
 
 Now let's create an `app/assets/javascripts/calculator.coffee` and add:
