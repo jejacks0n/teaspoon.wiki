@@ -4,14 +4,15 @@ Change the configuration to specify where the root of where your specs live.  Yo
 
 config/initializers/teaspoon.rb
 ```ruby
-Teaspoon.setup do |config|
+Teaspoon.configure do |config|
   config.root = Your::Engine.root
 end
 ```
 
 After doing that you can create (or move) the spec/javascripts path in the root of your engine.
 
-It's also common that you'd want the rake tasks from the root of your engine as well.  You can add the rake tasks to your own RakeFile by mapping it to run app:teaspoon:
+It's also common that you'd want the rake tasks from the root of your engine as well.  You can add the rake tasks to your own RakeFile by mapping it to run `app:teaspoon`:
+
 ```ruby
 desc "Run the javascript specs"
 task :teaspoon => "app:teaspoon"
