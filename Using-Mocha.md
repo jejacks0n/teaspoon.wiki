@@ -2,7 +2,7 @@ Teaspoon makes it pretty easy to use Mocha for your tests, and includes some nic
 
 To get setup for Mocha just configure your suites to use Mocha instead of Jasmine.  Here's an example of changing the default suite to use Mocha.
 
-config/initializers/teaspoon.rb
+spec/javascripts/teaspoon_env.rb
 ```ruby
 Teaspoon.configure do |config|
 
