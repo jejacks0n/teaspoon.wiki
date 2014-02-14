@@ -45,7 +45,3 @@ To make the test pass we just need to implement the `add` method.
 `rake teaspoon` again and that spec should be passing!
 
 If you'd prefer, you can also run your tests in the browser. Fire up your Rails server and visit [localhost:3000/teaspoon](http://localhost:3000/teaspoon) to run the specs in whichever browser you want.
-
-### Testing your application assets
-
-Teaspoon supports the assets pipeline, but [does not automatically load any](https://github.com/modeset/teaspoon/issues/24). To load any application Javascript asset, you have to specify it in the spec file or in `spec_helper.coffee`. (E.g. enable `#= require application` at the top of `spec_helper.coffee`.)
