@@ -1,3 +1,5 @@
+**Note:** This page seems out of date, and should be addressed.
+
 You can use Teaspoon to test Angular.  This is an experimental feature and should probably be added to and updated.
 
 To get setup for Angular testing configure your suites for the Angular scenario spec helper:
