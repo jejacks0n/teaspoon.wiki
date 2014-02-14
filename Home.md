@@ -14,8 +14,8 @@
 
 
 ## Drivers
+- [[Using PhantomJS|Using PhantomJS]] - Trouble locating the phantomjs bin, or the gem not working for you? This might help.
 - [[Using Selenium WebDriver|Using Selenium WebDriver]] - Don't like or don't have support for PhantomJS? Use Selenium WebDriver with Firefox instead.
-- [[Using phantomjs|Using phantomjs]] - Trouble locating the phantomjs bin, or the gem not working for you? This might help.
 
 
 ## Blogish
