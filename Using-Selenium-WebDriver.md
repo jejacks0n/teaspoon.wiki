@@ -9,16 +9,17 @@ You'll need to include the `selenium-webdriver` gem in your Gemfile.
 gem "selenium-webdriver"
 ```
 
-Configure Teaspoon to use the selenium driver.
+Configure Teaspoon to use the selenium driver. You can also pass some options along to Selenium using the `driver_options` directive.
 
-teaspoon_env.rb
+spec/javascripts/teaspoon_env.rb
 ```ruby
-Teaspoon.setup do |config|
+Teaspoon.configure do |config|
   config.driver = "selenium"
+  # config.driver_options = {client_browser: :firefox}
 end
 ```
 
-Now when you run `rake teaspoon` it should be using Firefox to run your specs (right now there's only support for Firefox.) You can also override the driver using `rake teaspoon DRIVER=selenium` or `bundle exec teaspoon --driver=selenium`.
+Now when you run `rake teaspoon` it should be using Firefox to run your specs. You can also override the driver using `rake teaspoon DRIVER=selenium` or `bundle exec teaspoon --driver=selenium`.
 
 ## Travis CI
 
