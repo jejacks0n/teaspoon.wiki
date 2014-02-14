@@ -1,27 +1,29 @@
 ## Setting up Teaspoon
-If you're using RequireJS and want full integration with Teaspoon you can set the option of "use_require" in your suite config.
+If you're using RequireJS and want full integration with Teaspoon you can simply tell it to use the RequireJS boot partial for your suite.
 
-config/initializers/teaspoon.rb
+spec/javascripts/teaspoon_env.rb
 ```ruby
 config.suite do |suite|
-  suite.use_require = true
+  suite.boot_partial = "boot_require_js"
 end
 ```
 
-In your spec helper, you will need to include the require.js library that you use, using sprockets.
+In your spec helper, you'll need to include the `require.js` library that you use.
 
 spec/javascripts/spec_helper.js
 ```javascript
 //= require require
 ```
 
-When this test suite runs, it will embed a require configuration and a require block to load all the specs that need to be run, similar to below. If you're using a library that stores a requirejs config at `Rails.application.config.requirejs.user_config`, such as [requirejs-rails](https://github.com/jwhitley/requirejs-rails), this config will be used, with `baseUrl` overridden to `'/assets'`.
+This embeds a `require` configuration and a `require` callback to load all the specs that need to be run.
+
+If you're have, and have configured [requirejs-rails](https://github.com/jwhitley/requirejs-rails), this configuration will be used.
+
+The following is an example of what happens behind the scenes in the RequireJS boot partial.
 
 ```javascript
 require.config({
-  paths: {
-    baseUrl: '/assets'
-  }
+  paths: {baseUrl: '/assets'}
 });
 
 require(['SomeModel_spec.js'] , function () {
@@ -30,7 +32,8 @@ require(['SomeModel_spec.js'] , function () {
 ```
 
 ## Writing your specs
-In your spec, you can include your other assets. If you have custom paths setup in a require config, you may need to include that using sprockets in your spec helper.
+
+In your specs, you can now require other assets. If you have custom paths setup in a require config, you may need to include that using sprockets in your spec helper.
 
 SomeModel_spec.js
 ```javascript
