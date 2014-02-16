@@ -1,7 +1,7 @@
 ## Setting up Teaspoon
 If you're using RequireJS and want full integration with Teaspoon you can simply tell it to use the RequireJS boot partial for your suite.
 
-spec/javascripts/teaspoon_env.rb
+spec/teaspoon_env.rb
 ```ruby
 config.suite do |suite|
   suite.boot_partial = "boot_require_js"
