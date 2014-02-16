@@ -6,7 +6,7 @@ This page provides migration steps for Teaspoon, and at the bottom provides a li
 
 While migration is fairly painless your results may vary.
 
-## Migration Steps
+### Migration Steps
 
 1. Remove Jasminerice from your Gemfile and delete the initializer (`config/initializers/jasminerice.rb`).
 2. Add Teaspoon to your Gemfile with `gem "teaspoon"` and install it with `rails g teaspoon:install`
@@ -16,7 +16,7 @@ This is where it gets interesting. So, Teaspoon prefers that you name your files
 
 While you can use a manifest approach with Teaspoon, you lose some of the really cool features -- like running a single file instead of your entire suite.. Read on based on what you'd like to do.
 
-### I'd prefer to utilize a better testing setup.
+#### I'd prefer to utilize a better testing setup.
 
 Awesome! You'll just need to make sure your spec files are named properly (eg. filename_spec.js -- or js.coffee etc.)
 
@@ -30,8 +30,7 @@ If you're using jasmine-jquery you'll need to require it in your spec_helper (th
 
 Browse to `/teaspoon` instead of `/jasmine`.
 
-
-### I don't care about cool features.
+#### I don't care about cool features.
 
 That's cool, you'll just need to adjust your configuration a bit. Open up `config/initializers/teaspoon.rb` and change the configuration for the default suite to this:
 
@@ -53,11 +52,11 @@ If you're using jasmine-jquery you'll have to require it in your spec_helper (th
 //= require support/jasmine-jquery
 ```
 
-## Using Fixtures
+### Using Fixtures
 
 When migrating from Jasminerice, you may have to deal with a change in syntax involving fixtures. You no longer need `preloadFixtures()` calls, and you should change `loadFixtures` to `fixture.load` in all of your specs.
 
-## Alternate Projects
+### Alternate Projects
 
 Here's a list of alternative projects that you might want to check out as well:
 
