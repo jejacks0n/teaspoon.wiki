@@ -2,7 +2,7 @@ It's a common technique to have a dummy application within your engine test suit
 
 Change the configuration to specify where the root of where your specs live.  You can do this in an initializer in the dummy application, which you can get by running the `rails g teaspoon:install` generator from within the dummy app.
 
-spec/javascripts/teaspoon_env.rb
+spec/teaspoon_env.rb
 ```ruby
 unless defined?(Rails)
   ENV["RAILS_ROOT"] = File.expand_path("../dummy", __FILE__)
