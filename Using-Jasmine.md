@@ -2,7 +2,7 @@ By default Teaspoon uses Jasmine.  You shouldn't have to do anything at all to g
 
 Congratulations, you're done.  Now go write some specs.
 
-## Example Spec
+### Example Spec
 ```javascript
 //= require jquery
 describe("My great feature", function() {
@@ -15,7 +15,7 @@ describe("My great feature", function() {
 });
 ```
 
-## Example Fixture Usage
+### Example Fixture Usage
 ```javascript
 //= require jquery
 fixture.preload("fixture.html", "fixture.json"); // make the actual requests for the files
