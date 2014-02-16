@@ -2,14 +2,13 @@ Teaspoon makes it pretty easy to use Mocha for your tests, and includes some nic
 
 To get setup for Mocha just configure your suites to use Mocha instead of Jasmine.  Here's an example of changing the default suite to use Mocha.
 
-spec/javascripts/teaspoon_env.rb
+spec/teaspoon_env.rb
 ```ruby
 Teaspoon.configure do |config|
-
   config.suite do |suite|
-    suite.javascripts = ["teaspoon-mocha", "support/expect", "support/sinon"]
+    suite.use_framework :mocha
+    suite.javascripts += ["support/expect", "support/sinon"]
   end
-
 end
 ```
 
@@ -17,7 +16,7 @@ You'll notice that we also included [expect.js](https://github.com/LearnBoost/ex
 
 If you're into [Chai](http://chaijs.com), we include it as a support library as well. And you should check out the [konacha-chai-matchers](https://github.com/matthijsgroen/konacha-chai-matchers) project -- there's some good stuff in there and you can easily utilize the features there within Teaspoon.
 
-## Example Spec
+### Example Spec
 ```javascript
 //= require jquery
 describe("My great feature", function() {
@@ -30,7 +29,7 @@ describe("My great feature", function() {
 });
 ```
 
-## Example Fixture Usage
+### Example Fixture Usage
 ```javascript
 fixture.preload("fixture.html", "fixture.json"); // make the actual requests for the files
 
