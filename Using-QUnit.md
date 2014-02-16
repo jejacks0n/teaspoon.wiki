@@ -1,21 +1,15 @@
 To get setup for QUnit you'll need to configure your suites.  Since QUnit tests aren't considered specs, we need to adjust the path to point to `test/javascripts`.  You should make a `test/javascripts` path and then change your suite(s).
 
-test/javascripts/teaspoon_env.rb
+test/teaspoon_env.rb
 ```ruby
 Teaspoon.configure do |config|
-  config.asset_paths = ["test/javascripts", "test/javascripts/stylesheets"]
-  config.fixture_path = "test/javascripts/fixtures"
-
   config.suite do |suite|
-    suite.matcher = "test/javascripts/**/*_test.{js,js.coffee,coffee}"
-    suite.javascripts = ["teaspoon/qunit"]
-    suite.helper = "test_helper"
+    suite.use_framework :qunit    
   end
-
 end
 ```
 
-## Example Test
+### Example Test
 ```javascript
 //= require jquery
 module("My great feature");
@@ -26,7 +20,7 @@ test("will change the world", 2, function() {
 });
 ```
 
-## Example Fixture Usage
+### Example Fixture Usage
 ```javascript
 fixture.preload("fixture.html", "fixture.json");
 
