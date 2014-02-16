@@ -1,4 +1,4 @@
-**Note:** This page seems out of date, and should be addressed.
+**Note:** This page seems out of date, and should be addressed.<br/>
 **Note:** This is an experimental feature and should probably be added to and updated.
 
 To get setup for Angular Scenarios just configure your suites to use Angular. Here's an example of changing the default suite to use Angular.
@@ -12,7 +12,7 @@ Teaspoon.configure do |config|
 end
 ```
 
-Then configure _expect in your spec helper:
+Then define an _expect method in your spec helper:
 
 ```javascript
 // angular-scenario expectations require futures:
