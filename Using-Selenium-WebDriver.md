@@ -2,7 +2,7 @@ Teaspoon allows using Selenium when running specs from the rake task or command 
 
 This page is dedicated to how to get setup and running.
 
-## Setup
+### Setup
 
 You'll need to include the `selenium-webdriver` gem in your Gemfile.
 ```ruby
@@ -21,7 +21,7 @@ end
 
 Now when you run `rake teaspoon` it should be using Firefox to run your specs. You can also override the driver using `rake teaspoon DRIVER=selenium` or `bundle exec teaspoon --driver=selenium`.
 
-## Travis CI
+### Travis CI
 
 To get this running on Travis CI, you'll need to add a `.travis.yml` file that contains the following:
 
