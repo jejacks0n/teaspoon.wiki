@@ -1,15 +1,26 @@
 **Note:** This page seems out of date, and should be addressed.
+**Note:** This is an experimental feature and should probably be added to and updated.
 
-You can use Teaspoon to test Angular.  This is an experimental feature and should probably be added to and updated.
+To get setup for Angular Scenarios just configure your suites to use Angular. Here's an example of changing the default suite to use Angular.
 
-To get setup for Angular testing configure your suites for the Angular scenario spec helper:
+spec/teaspoon_env.rb
+```ruby
+Teaspoon.configure do |config|
+  config.suite do |suite|
+    suite.use_framework :angular
+  end
+end
+```
+
+Then configure _expect in your spec helper:
 
 ```javascript
 // angular-scenario expectations require futures:
 window._expect = function(value) { expect({value: value}) }
 ```
 
-## Example Spec
+### Example Spec
+
 ```javascript
 describe("My great feature", function() {
 
@@ -20,7 +31,8 @@ describe("My great feature", function() {
 });
 ```
 
-## Example Fixture Usage
+### Example Fixture Usage
+
 ```javascript
 fixture.preload("fixture.html", "fixture.json"); // make the actual requests for the files
 
@@ -39,7 +51,7 @@ describe("Using fixtures", function() {
 });
 ```
 
-## Example Directive Spec
+### Example Directive Spec
 
 This test expects there to be a directive that restricts to an (E)lement and a scoped property called `aScopeProp`. It also expects that you are using external templates (via the directive object property `templateUrl`), in this case it is expecting a HAML-marked-up template. You'll need to make sure you're loading angular-mocks.js along with angular.js, and likely angular-resource.js.
 
