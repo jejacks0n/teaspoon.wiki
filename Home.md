@@ -1,10 +1,10 @@
-**Note:** These pages have been updated to reflect 0.8, and may not be entirely accurate for previous versions of the gem.
+**Note:** These pages reflect the master branch, and may not be entirely accurate for previous versions of the gem.
 
 ## General
 - [[Quick Start Walkthrough|Quick Start Walkthrough]] - New to Javascript testing? Get started with this basic walkthrough.
 - [[Testing Engine Assets|Testing Engine Assets]] - Building a Rails Engine? Test your code relative to your engine with this technique.
 - [[RequireJS with Teaspoon|RequireJS with Teaspoon]] - Using RequireJS or AMD? This outlines a good integration technique.
-
+- [[Changelog|Changelog]] - Updating? Seeing deprecation warnings, or just want to know what's new?
 
 ## Test Frameworks
 - [[Using Jasmine|Using Jasmine]] - Examples and information about using Jasmine.
