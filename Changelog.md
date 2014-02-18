@@ -30,10 +30,10 @@ suite.use_framework :mocha, "1.10.0"
 
 #### Formatters
 
-Running CI with two formatters is easier, as formatters can be sent to file output instead of just $stdout by using > in the formatter name to be used.
+Running CI with two formatters is easier, as formatters can be sent to file output instead of just $stdout by using > in the formatter name to be used. Just remember to wrap it in a string when you specify it in the CLI -- or all output will be piped to that file.
 
 ```
-teaspoon --format=dots,junit>/path/to/junit_output.xml
+teaspoon --format="dots,junit>/path/to/junit_output.xml"
 config.formatters =  ["dots", "junit>/path/to/junit_output.xml"]
 ```
 
