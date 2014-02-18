@@ -2,7 +2,7 @@ This page is by no means comprehensive, but it does outline notable version high
 
 ### v0.8.0
 
-Configuration has changed considerably, and deprecation warnings have been provided. In general it's probably best to remove your /initializers/teaspoon.rb and reinstall using the generator. Configuration is now consolidate into spec/teaspoon_env.rb. **This can cause a stack level too deep exception unless the teaspoon_env.rb file properly wraps the loading in a `defined?(Rails)` check.**
+Configuration has changed considerably, and deprecation warnings have been provided. In general it's probably best to remove your /initializers/teaspoon.rb and reinstall using the generator. Configuration is now consolidated into spec/teaspoon_env.rb. **This can cause a stack level too deep exception unless the teaspoon_env.rb file properly wraps the loading in a `defined?(Rails)` check.**
 
 #### Coverage reports
 
