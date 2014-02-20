@@ -7,14 +7,14 @@ config.suite do |suite|
 end
 ```
 
-In your spec helper, you'll need to include the `require.js` library that you use.
+This embeds a `require` configuration and a `require` callback to load all the specs that need to be run.
+
+Now, in your spec helper you'll need to include the `require.js` library that you use. Teaspoon doesn't ship with it.
 
 spec/javascripts/spec_helper.js
 ```javascript
 //= require require
 ```
-
-This embeds a `require` configuration and a `require` callback to load all the specs that need to be run.
 
 If you're have, and have configured [requirejs-rails](https://github.com/jwhitley/requirejs-rails), this configuration will be used.
 
