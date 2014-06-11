@@ -15,7 +15,7 @@ spec/javascripts/teaspoon_env.rb
 ```ruby
 Teaspoon.configure do |config|
   config.driver = "selenium"
-  # config.driver_options = {client_browser: :firefox}
+  # config.driver_options = {client_driver: :firefox}
 end
 ```
 
