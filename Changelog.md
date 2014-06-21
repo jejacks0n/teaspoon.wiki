@@ -4,6 +4,13 @@ This page is by no means comprehensive, but it does outline notable version high
 
 Configuration has changed considerably, and deprecation warnings have been provided. In general it's probably best to remove your /initializers/teaspoon.rb and reinstall using the generator. Configuration is now consolidated into spec/teaspoon_env.rb. **This can cause a stack level too deep exception unless the teaspoon_env.rb file properly wraps the loading of rails in a `defined?(Rails)` check.**
 
+#### Upgrade Steps
+
+1. backup your `spec/teaspoon_env.rb` file.
+2. run the install generator to get the new `teaspoon_env.rb`.
+3. migrate your old settings into the new file, noting the changes that might exist.
+4. move all settings that you had in `config/initializers/teaspoon.rb` into `spec/teaspoon_env.rb` and delete the initializer.
+
 #### Coverage reports
 
 Coverage has changed in terms of configuration, to allow for different coverage configurations, and they behave a lot like suite configurations now. You can have any number of coverage configurations and can specify which coverage configuration to use from the command line.
