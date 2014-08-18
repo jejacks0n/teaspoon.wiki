@@ -19,6 +19,10 @@ Note that we require Rails from the dummy application. After doing that you can 
 It's also common that you'd want the rake tasks from the root of your engine as well.  You can add the rake tasks to your own RakeFile by mapping it to run `app:teaspoon`:
 
 ```ruby
+# Load the dummy app's rake tasks
+APP_RAKEFILE = File.expand_path("../spec/dummy/Rakefile", __FILE__)
+load "rails/tasks/engine.rake"
+
 desc "Run the javascript specs"
 task :teaspoon => "app:teaspoon"
 ```
