@@ -30,6 +30,14 @@ require(['SomeModel_spec.js'] , function () {
 });
 ```
 
+If you're running with Code Coverage the RequireJS boot partial will add two extra options to the configuration:
+```javascript
+require.config({
+  paths: {baseUrl: '/assets', urlArgs: 'instrument=1', waitSeconds: 0}
+});
+```
+This ensures all files loaded through RequireJS are flagged for instrumentation and disables timeout errors which the files are loaded.
+
 ### Writing your specs
 
 In your specs, you can now require other assets. If you have custom paths setup in a require config, you may need to include that using sprockets in your spec helper.
