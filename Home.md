@@ -17,9 +17,3 @@
 - [[Using PhantomJS|Using PhantomJS]] - Trouble locating the phantomjs bin, or the gem not working for you? This might help.
 - [[Using Selenium WebDriver|Using Selenium WebDriver]] - Don't like or don't have support for PhantomJS? Use Selenium WebDriver with Firefox instead.
 - [[Using Capybara Webkit|Using Capybara Webkit]] - Want to run against Webkit builds? Capybara Webkit enables using Webkit instead of Firefox.
-
-
-## Blogish
-
-- [[The Story (as told by jejacks0n)|The Story (as told by jejacks0n)]] - Background about why we wanted to create Teaspoon.
-- [[Migrating from Jasminerice|Migrating from Jasminerice]] - Migrating from Jasminerice? Follow this simple walkthrough.
