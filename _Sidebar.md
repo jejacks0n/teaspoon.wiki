@@ -1,17 +1,16 @@
 ## General
-- [[Teaspoon Configuration|Teaspoon Configuration]] - Lost your teaspoon_env? We've got you covered.
-- [[Quick Start Walkthrough|Quick Start Walkthrough]] - New to Javascript testing? Get started with this basic walkthrough.
-- [[Testing Engine Assets|Testing Engine Assets]] - Building a Rails Engine? Test your code relative to your engine with this technique.
-- [[RequireJS with Teaspoon|RequireJS with Teaspoon]] - Using RequireJS or AMD? This outlines a good integration technique.
-- [[Changelog|Changelog]] - Updating? Seeing deprecation warnings, or just want to know what's new?
+- [[Changelog|Changelog]]
+- [[Teaspoon Configuration|Teaspoon Configuration]]
+- [[Quick Start Walkthrough|Quick Start Walkthrough]]
+- [[Testing Engine Assets|Testing Engine Assets]]
+- [[RequireJS with Teaspoon|RequireJS with Teaspoon]]
 
 ## Test Frameworks
-- [[Using Jasmine|Using Jasmine]] - Examples and information about using Jasmine.
-- [[Using Mocha|Using Mocha]] - Examples and information about using Mocha.
-- [[Using QUnit|Using QUnit]] - Examples and information about using QUnit.
-
+- [[Using Jasmine|Using Jasmine]]
+- [[Using Mocha|Using Mocha]]
+- [[Using QUnit|Using QUnit]]
 
 ## Drivers
-- [[Using PhantomJS|Using PhantomJS]] - Trouble locating the phantomjs bin, or the gem not working for you? This might help.
-- [[Using Selenium WebDriver|Using Selenium WebDriver]] - Don't like or don't have support for PhantomJS? Use Selenium WebDriver with Firefox instead.
-- [[Using Capybara Webkit|Using Capybara Webkit]] - Want to run against Webkit builds? Capybara Webkit enables using Webkit instead of Firefox.
+- [[Using PhantomJS|Using PhantomJS]]
+- [[Using Selenium WebDriver|Using Selenium WebDriver]]
+- [[Using Capybara Webkit|Using Capybara Webkit]]
