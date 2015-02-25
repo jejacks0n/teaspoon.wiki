@@ -1,5 +1,4 @@
 ## General
-- [[Changelog|Changelog]]
 - [[Teaspoon Configuration|Teaspoon Configuration]]
 - [[Quick Start Walkthrough|Quick Start Walkthrough]]
 - [[Testing Engine Assets|Testing Engine Assets]]
