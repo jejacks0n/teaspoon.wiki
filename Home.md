@@ -5,7 +5,7 @@
 - [[Quick Start Walkthrough|Quick Start Walkthrough]] - New to Javascript testing? Get started with this basic walkthrough.
 - [[Testing Engine Assets|Testing Engine Assets]] - Building a Rails Engine? Test your code relative to your engine with this technique.
 - [[RequireJS with Teaspoon|RequireJS with Teaspoon]] - Using RequireJS or AMD? This outlines a good integration technique.
-- [[Changelog|Changelog]] - Updating? Seeing deprecation warnings, or just want to know what's new?
+- [Changelog](https://github.com/modeset/teaspoon/blob/master/CHANGELOG.md) - Updating? Seeing deprecation warnings, or just want to know what's new?
 
 ## Test Frameworks
 - [[Using Jasmine|Using Jasmine]] - Examples and information about using Jasmine.
