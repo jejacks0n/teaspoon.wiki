@@ -3,6 +3,7 @@
 - [[Quick Start Walkthrough|Quick Start Walkthrough]]
 - [[Testing Engine Assets|Testing Engine Assets]]
 - [[RequireJS with Teaspoon|RequireJS with Teaspoon]]
+- [Changelog](https://github.com/modeset/teaspoon/blob/master/CHANGELOG.md)
 
 ## Test Frameworks
 - [[Using Jasmine|Using Jasmine]]
