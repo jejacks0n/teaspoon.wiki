@@ -15,6 +15,10 @@ spec/javascripts/spec_helper.js
 ```javascript
 //= require require
 ```
+If you place require.js under the support directory, as suggested, you'll do
+```javascript
+//= require support/require
+```
 
 If you're have, and have configured [requirejs-rails](https://github.com/jwhitley/requirejs-rails), this configuration will be used.
 
