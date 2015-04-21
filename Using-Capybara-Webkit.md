@@ -14,7 +14,7 @@ Configure Teaspoon to use the capybara_webkit driver.
 spec/javascripts/teaspoon_env.rb
 ```ruby
 Teaspoon.configure do |config|
-  config.driver = "capybara_webkit"
+  config.driver = :capybara_webkit
 end
 ```
 
