@@ -117,8 +117,8 @@ These configuration directives are applicable only when running via the rake tas
   <a href="https://github.com/modeset/teaspoon/wiki/Using-Selenium-WebDriver">Using Selenium WebDriver</a><br/><br/>
   <a href="https://github.com/modeset/teaspoon/wiki/Using-Capybara-Webkit">Using Capybara Webkit</a><br/><br/>
 
-  <b>available:</b> phantomjs, selenium, capybara-webkit<br/>
-  <b>default:</b> <code>"phantomjs"</code>
+  <b>available:</b> :phantomjs, :selenium, :capybara_webkit<br/>
+  <b>default:</b> <code>:phantomjs</code>
 
   <ul>
     <li>CLI: -d, --driver DRIVER</li>
