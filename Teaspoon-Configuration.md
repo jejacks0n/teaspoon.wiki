@@ -38,7 +38,8 @@
   Specify the framework and optionally version you would like to use. This will do some basic setup for you -- which you can override with the directives below. This should be specified first, as it can override other directives.<br/><br/>
   <b>Note:</b> If no version is specified, the latest is assumed.<br/><br/>
 
-  <b>available:</b> jasmine[1.3.1], mocha[1.10.0, 1.17.1] qunit[1.12.0, 1.14.0]<br/>
+  <b>available:</b> jasmine, mocha, qunit<br/>
+  <b>version:</b> run <code>rake teaspoon:info</code> for available framework versions.<br/>
   <b>default:</b> <code>[no default]</code>
 </dd>
 
@@ -57,11 +58,9 @@
 
 <dt> javascripts </dt><dd>
   The core Teaspoon javascripts. If you're using the `use_framework` directive this will be set based on that, but it can be useful to provide an override to use a custom version of a test framework.<br/>
-  <b>Note:</b> It's recommended to only include the core files here, as you can require support libraries from your spec helper.<br/>
-  <b>Note:</b> For CoffeeScript files use <code>"teaspoon/jasmine"</code> etc.<br/><br/>
+  <b>Note:</b> It's recommended you use this as a last resort, as you can require support libraries from your spec helper.<br/>
 
-  <b>available:</b> teaspoon-jasmine, teaspoon-mocha, teaspoon-qunit<br/>
-  <b>default:</b> <code>["jasmine/1.3.1", "teaspoon-jasmine"]</code>
+  <b>default:</b> <code>[]</code>
 </dd>
 
 <dt> stylesheets </dt><dd>
@@ -82,12 +81,6 @@
   Partial to be rendered in the body tag of the runner. You can define your own to create a custom body structure if needed.<br/><br/>
 
   <b>default:</b> <code>"body"</code>
-</dd>
-
-<dt> no_coverage </dt><dd>
-  Assets to be ignored when generating coverage reports. Accepts an array of filenames or regular expressions. The default excludes assets from vendor, gems and support libraries.<br/><br/>
-
-  <b>default:</b> <code>[%r{/lib/ruby/gems/}, %r{/vendor/assets/}, %r{/support/}, %r{/(.+)_helper.}]</code>
 </dd>
 
 <dt> hook(name, &block) </dt><dd>
@@ -263,6 +256,15 @@ These configuration directives are applicable only when running via the rake tas
 
   <b>default:</b> <code>"coverage"</code>
 </dd>
+
+<dl>
+
+<dt> ignore </dt><dd>
+  Assets to be ignored when generating coverage reports. Accepts an array of filenames or regular expressions. The default excludes assets from vendor, gems and support libraries.<br/><br/>
+
+  <b>default:</b> <code>[%r{/lib/ruby/gems/}, %r{/vendor/assets/}, %r{/support/}, %r{/(.+)_helper.}]</code>
+</dd>
+
 
 <dl>
 
