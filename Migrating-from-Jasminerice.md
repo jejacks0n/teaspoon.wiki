@@ -9,7 +9,7 @@ While migration is fairly painless your results may vary.
 ### Migration Steps
 
 1. Remove Jasminerice from your Gemfile and delete the initializer (`config/initializers/jasminerice.rb`).
-2. Add Teaspoon to your Gemfile with `gem "teaspoon"` and install it with `rails g teaspoon:install`
+2. Add Teaspoon to your Gemfile with `gem "teaspoon-jasmine"` and install it with `rails g teaspoon:install`
 3. Rename `spec/javascripts/spec.js` to `spec/javascripts/spec_helper.js` (or .js.coffee, etc.)
 
 This is where it gets interesting. So, Teaspoon prefers that you name your files a specific way (filename_spec.js), while Jasminerice uses a manifest approach (requiring all your spec files from spec.js).
