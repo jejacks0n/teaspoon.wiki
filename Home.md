@@ -20,4 +20,4 @@
 
 
 ## Development
-- [[Teaspoon Development|Teaspoon Development]] - Notes on working in the Teaspoon codebase.
+- [[Developing Teaspoon|Developing Teaspoon]] - Notes on working in the Teaspoon codebase.
