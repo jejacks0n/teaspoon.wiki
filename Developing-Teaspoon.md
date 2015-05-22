@@ -9,14 +9,14 @@ Running the tests should be straightforward:
 
 The default tests run 8 suites:
 
-0. teaspoon core's ruby tests
-0. teaspoon core's javascript tests
-0. teaspoon-jasmine's integration tests
-0. teaspoon-jasmine's javascript tests
-0. teaspoon-mocha's integration tests
-0. teaspoon-mocha's javascript tests
-0. teaspoon-qunit's integration tests
-0. teaspoon-qunit's javascript tests
+0. teaspoon core's ruby tests (`rspec spec`)
+0. teaspoon core's javascript tests (`rake teaspoon`)
+0. teaspoon-jasmine's integration tests (`rake teaspoon:jasmine:spec`)
+0. teaspoon-jasmine's javascript tests (`rake teaspoon:jasmine:jsspec`)
+0. teaspoon-mocha's integration tests (`rake teaspoon:mocha:spec`)
+0. teaspoon-mocha's javascript tests (`rake teaspoon:mocha:jsspec`)
+0. teaspoon-qunit's integration tests (`rake teaspoon:qunit:spec`)
+0. teaspoon-qunit's javascript tests (`rake teaspoon:qunit:jsspec`)
 
 Most of the framework extension happens in javascript. Therefore, there aren't many (if at all) framework-specific ruby tests because frameworks don't contain much ruby code. The framework-specific tests generally check that teaspoon installs correctly, the framework javascript tests run, dummy tests run in the browser, and dummy tests run on the CLI.
 
