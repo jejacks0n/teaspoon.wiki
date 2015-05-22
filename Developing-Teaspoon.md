@@ -9,7 +9,7 @@ Running the tests should be straightforward:
 
 The default tests run 8 suites:
 
-0. teaspoon core's ruby tests (`rspec spec`)
+0. teaspoon core's ruby tests (`rake spec`)
 0. teaspoon core's javascript tests (`rake teaspoon`)
 0. teaspoon-jasmine's integration tests (`rake teaspoon:jasmine:spec`)
 0. teaspoon-jasmine's javascript tests (`rake teaspoon:jasmine:jsspec`)
