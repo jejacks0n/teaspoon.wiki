@@ -1,6 +1,6 @@
-[Running tests with Teaspoon](http://jstest.jcoglan.com/teaspoon.html)
-
 [Setting Up Your Rails App For JavaScript Testing](https://www.devmynd.com/blog/2014-9-setting-up-your-rails-app-for-javascript-testing)
+
+[Running tests with Teaspoon](http://jstest.jcoglan.com/teaspoon.html)
 
 [Testing Javascript with Teaspoon and Jasmine (video)](https://www.youtube.com/watch?v=Eg6z9h6Y8wQ)
 
