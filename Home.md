@@ -6,6 +6,7 @@
 - [[Testing Engine Assets|Testing Engine Assets]] - Building a Rails Engine? Test your code relative to your engine with this technique.
 - [[RequireJS with Teaspoon|RequireJS with Teaspoon]] - Using RequireJS or AMD? This outlines a good integration technique.
 - [[Helpful Links|Helpful Links]] - Need inspiration or help? A collection of resources utilizing Teaspoon.
+- [[Micro-Applications|Micro-Applications]] - Want a really simple Teaspoon setup? Here's an example of a one file Rails app with Teaspoon.
 - [Changelog](https://github.com/modeset/teaspoon/blob/master/CHANGELOG.md) - Updating? Seeing deprecation warnings, or just want to know what's new?
 
 ## Test Frameworks
