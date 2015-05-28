@@ -4,6 +4,7 @@
 - [[Testing Engine Assets|Testing Engine Assets]]
 - [[RequireJS with Teaspoon|RequireJS with Teaspoon]]
 - [[Helpful Links|Helpful Links]]
+- [[Micro-Applications|Micro-Applications]]
 - [Changelog](https://github.com/modeset/teaspoon/blob/master/CHANGELOG.md)
 
 ## Test Frameworks
