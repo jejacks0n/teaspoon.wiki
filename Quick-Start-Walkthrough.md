@@ -16,7 +16,7 @@ Let's write a basic implementation in CoffeeScript using Jasmine (though you cou
 #= require calculator
 describe "Calculator", ->
 
-  it "should add two digits", ->
+  it "should add two numbers", ->
     expect( new Calculator().add(2,2) ).toBe(4)
 ```
 
