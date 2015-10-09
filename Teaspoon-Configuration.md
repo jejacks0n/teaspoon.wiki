@@ -95,6 +95,12 @@
   <b>default:</b> <code>true</code>
 </dd>
 
+<dt> js_extensions </dt><dd>
+  A list of non-.js file extensions Teaspoon should consider JavaScript files. When expanding assets (with <code>expand_assets</code> set to <code>true</code>), Teaspoon must convert extensions to <code>.js</code>. This is a list of extensions to substitute for <code>.js</code>.<br/><br/>
+
+  <b>default:</b> <code>[/(\.js)?.coffee/, /(\.js)?.es6/, ".es6.js"]</code>
+</dd>
+
 </dl>
 
 ### Console Runner Specific
