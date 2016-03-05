@@ -15,8 +15,8 @@
 ## Drivers
 - [[Using PhantomJS|Using PhantomJS]]
 - [[Using Selenium WebDriver|Using Selenium WebDriver]]
-- [[Using BrowserStack WebDriver|Using BrowserStack WebDriver]]
 - [[Using Capybara Webkit|Using Capybara Webkit]]
+- [[Using BrowserStack WebDriver|Using BrowserStack WebDriver]]
 
 ## Development
 - [[Developing Teaspoon|Developing Teaspoon]]
