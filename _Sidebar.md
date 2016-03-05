@@ -15,6 +15,7 @@
 ## Drivers
 - [[Using PhantomJS|Using PhantomJS]]
 - [[Using Selenium WebDriver|Using Selenium WebDriver]]
+- [[Using BrowserStack WebDriver|Using BrowserStack WebDriver]]
 - [[Using Capybara Webkit|Using Capybara Webkit]]
 
 ## Development
