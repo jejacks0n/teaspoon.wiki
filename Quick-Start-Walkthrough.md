@@ -1,7 +1,7 @@
-This page provides a quick and simple walkthrough of how to begin writing Javascript specs using Teaspoon.
+This page provides a quick and simple walkthrough of how to begin writing Javascript specs using Teaspoon and Jasmine.
 
 1. Create a new Rails app
-2. Install Teaspoon and bootstrap it with the generator (`rails g teaspoon:install`)
+2. Install the Teaspoon Jasmine gem and bootstrap it with the generator (`rails g teaspoon:install`)
 3. Write your first spec (walkthrough below)
 4. Run the test suite
 5. Red. green. refactor.
