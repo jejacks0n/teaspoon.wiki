@@ -33,7 +33,7 @@ Teaspoon.configure do |config|
     }],
     username: ENV['BROWSERSTACK_USERNAME'],
     access_key: ENV['BROWSERSTACK_ACCESS_KEY'],
-    project: 'BrowserStack Project Name'
+    project: 'BrowserStack Project Name',
     build: 'BrowserStack Build Name',
   }
 end
