@@ -2,7 +2,7 @@ Teaspoon is largely conventional, meaning it shouldn't surprise you with its cho
 
 Running the tests should be straightforward:
 
-0. `git clone https://github.com/modeset/teaspoon.git`
+0. `git clone https://github.com/jejacks0n/teaspoon.git`
 0. `cd teaspoon`
 0. `bundle`
 0. `rake`
