@@ -47,3 +47,10 @@ describe("Using fixtures", function() {
   });
 });
 ```
+
+### Setting Mocha's interface
+To set a [Mocha interface](http://mochajs.org/#interfaces) other than the default `bdd`, call `window.env.ui` in your `spec_helper` file. Example:
+```js
+// spec/javascripts/spec_helper.js
+window.env.ui('tdd')
+```
