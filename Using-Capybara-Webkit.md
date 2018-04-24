@@ -22,7 +22,16 @@ Now when you run `rake teaspoon` it should be using Capybara Webkit to run your 
 
 ### Travis CI
 
-To get this running on Travis CI, you'll need to add a `.travis.yml` file that contains the following:
+To get this running on Travis CI, you'll need to modify your `.travis.yml` file. [See the Travis docs](https://docs.travis-ci.com/user/gui-and-headless-browsers/).
+
+#### using xvfb-run
+Put `xvfb-run` before the teaspoon command.
+
+```
+script: xvfb-run teaspoon
+```
+
+#### using xvfb directly
 
 .travis.yml
 ```yaml
