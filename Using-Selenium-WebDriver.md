@@ -13,6 +13,10 @@ Configure Teaspoon to use the selenium driver. You can also pass some options al
 
 spec/javascripts/teaspoon_env.rb
 ```ruby
+require 'selenium-webdriver'
+# If you want to delegate the driver management to the webdrivers gem, you also need to require it here
+# require 'webdrivers' # or 'webdrivers/chromedriver' to be more specific
+
 Teaspoon.configure do |config|
   config.driver = :selenium
   # config.driver_options = {client_driver: :firefox}
