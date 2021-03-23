@@ -1,4 +1,4 @@
-Teaspoon under docker-compose with the selenium/standalone-* images make sure you always have a nice up-to-date official release to test against.
+Teaspoon under docker-compose with the selenium/standalone-* images makes sure you always have a nice up-to-date official release to test against.
 
 ### Setup
 
