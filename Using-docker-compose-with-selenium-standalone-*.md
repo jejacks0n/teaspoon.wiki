@@ -71,7 +71,6 @@ You can also use this setup on GitLab CI:
 .gitlab-ci.yml
 ```yaml
 teaspoon:
-  <<: *ruby_before_script
   image: ruby:2.7
   variables:
     SELENIUM_HOST: gitlab-selenium-server
