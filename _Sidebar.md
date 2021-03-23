@@ -17,7 +17,7 @@
 - [[Using Selenium WebDriver|Using Selenium WebDriver]]
 - [[Using Capybara Webkit|Using Capybara Webkit]]
 - [[Using BrowserStack WebDriver|Using BrowserStack WebDriver]]
-- [[Using-docker-compose-with-selenium-standalone-*|selenium/standalone-chrome]]
+- [[selenium/standalone-chrome|Using-docker-compose-with-selenium-standalone-*]]
 
 ## Development
 - [[Developing Teaspoon|Developing Teaspoon]]
